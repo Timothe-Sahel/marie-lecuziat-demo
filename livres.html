@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mes livres · Marie Le Cuziat, autrice jeunesse</title>
+<meta name="description" content="Tous les livres de Marie Le Cuziat, autrice jeunesse : romans, albums, nouvelles et documentaire.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..800,0..100,0..1;1,9..144,400..800,0..100,0..1&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="livres">
+
+<section class="section" style="padding-bottom:30px">
+  <div class="wrap">
+    <span class="eyebrow">Ma bibliothèque</span>
+    <h1 style="font-size:clamp(2.6rem,7vw,5rem)">Mes livres</h1>
+    <p class="lead" style="font-size:1.2rem;color:var(--ink-soft);max-width:52ch">Romans, albums, nouvelles… Cliquez sur un livre pour découvrir son histoire et comment il est né.</p>
+  </div>
+</section>
+<div class="stripes"></div>
+
+<section class="section" style="padding-top:44px">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="filters" role="group" aria-label="Filtrer par type">
+        <button class="chip" aria-pressed="true" data-f="*">Tous</button>
+        <button class="chip" aria-pressed="false" data-f="Roman">Romans</button>
+        <button class="chip" aria-pressed="false" data-f="Album">Albums</button>
+        <button class="chip" aria-pressed="false" data-f="autres">Nouvelles &amp; documentaire</button>
+      </div>
+      <span class="hand" id="count" style="font-size:1.7rem"></span>
+    </div>
+    <div class="books" id="all"></div>
+  </div>
+</section>
+
+<script src="books.js"></script>
+<script src="layout.js"></script>
+<script>
+  const grid = document.getElementById("all");
+  grid.innerHTML = BOOKS.map(bookCard).join("");
+  const count = document.getElementById("count");
+  function apply(f) {
+    let n = 0;
+    grid.querySelectorAll(".book").forEach(el => {
+      const t = el.dataset.type;
+      const show = f === "*" || t === f || (f === "autres" && t !== "Roman" && t !== "Album");
+      el.hidden = !show; if (show) n++;
+    });
+    count.textContent = n + (n > 1 ? " livres" : " livre");
+  }
+  document.querySelectorAll(".chip").forEach(c => c.addEventListener("click", () => {
+    document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === c));
+    apply(c.dataset.f);
+  }));
+  apply("*");
+  if (location.hash) openBook(location.hash.slice(1));
+</script>
+</body>
+</html>
