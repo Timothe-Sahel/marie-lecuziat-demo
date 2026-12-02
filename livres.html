@@ -4,32 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mes livres · Marie Le Cuziat, autrice jeunesse</title>
-<meta name="description" content="Tous les livres de Marie Le Cuziat, autrice jeunesse : romans, albums, nouvelles et documentaire.">
+<meta name="description" content="Tous les livres de Marie Le Cuziat, autrice jeunesse : romans, albums, BD, nouvelles et documentaire.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..800,0..100,0..1;1,9..144,400..800,0..100,0..1&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="livres">
 
-<section class="section" style="padding-bottom:30px">
+<section class="section center" style="padding-bottom:48px">
   <div class="wrap">
     <span class="eyebrow">Ma bibliothèque</span>
-    <h1 style="font-size:clamp(2.6rem,7vw,5rem)">Mes livres</h1>
-    <p class="lead" style="font-size:1.2rem;color:var(--ink-soft);max-width:52ch">Romans, albums, nouvelles… Cliquez sur un livre pour découvrir son histoire et comment il est né.</p>
+    <h1 style="font-size:clamp(3rem,8vw,5.6rem);text-transform:uppercase;letter-spacing:.03em">Mes livres</h1>
+    <p class="lead" style="max-width:38ch;margin:0 auto">Albums, romans, BD… Cliquez sur un livre pour découvrir son histoire et celles et ceux qui l’ont illustré.</p>
   </div>
 </section>
-<div class="stripes"></div>
 
-<section class="section" style="padding-top:44px">
+<section class="section" style="padding-top:0">
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head" style="border-top:1px solid var(--line);padding-top:28px">
       <div class="filters" role="group" aria-label="Filtrer par type">
         <button class="chip" aria-pressed="true" data-f="*">Tous</button>
-        <button class="chip" aria-pressed="false" data-f="Roman">Romans</button>
         <button class="chip" aria-pressed="false" data-f="Album">Albums</button>
+        <button class="chip" aria-pressed="false" data-f="Roman">Romans</button>
+        <button class="chip" aria-pressed="false" data-f="BD">BD</button>
         <button class="chip" aria-pressed="false" data-f="autres">Nouvelles &amp; documentaire</button>
       </div>
-      <span class="hand" id="count" style="font-size:1.7rem"></span>
+      <span class="count" id="count"></span>
     </div>
     <div class="books" id="all"></div>
   </div>
@@ -41,11 +41,12 @@
   const grid = document.getElementById("all");
   grid.innerHTML = BOOKS.map(bookCard).join("");
   const count = document.getElementById("count");
+  const main = ["Roman", "Album", "BD"];
   function apply(f) {
     let n = 0;
     grid.querySelectorAll(".book").forEach(el => {
       const t = el.dataset.type;
-      const show = f === "*" || t === f || (f === "autres" && t !== "Roman" && t !== "Album");
+      const show = f === "*" || t === f || (f === "autres" && !main.includes(t));
       el.hidden = !show; if (show) n++;
     });
     count.textContent = n + (n > 1 ? " livres" : " livre");

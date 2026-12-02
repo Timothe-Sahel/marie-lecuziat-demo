@@ -1,6 +1,58 @@
 // Données des livres — reprises du site actuel (marie-lecuziat.com/mes-livres)
 const BOOKS = [
   {
+    id: "balise-rouge", type: "Roman", title: "La Balise rouge", img: "img/balise-rouge.jpg", extra: "img/balise-rouge-2.jpg",
+    publisher: "Éditions Marguerette", publisherUrl: "https://www.marguerette.com/products/le-livre-la-balise-rouge", illus: "Jeanne Gauthier", date: "Décembre 2026", age: "Dès 7 ans · 104 pages", color: "var(--sea)", isNew: true,
+    hook: "Joséphine a grandi. Cette année, son petit cousin Arthur l’accompagne chez leur grand-père, au bord de la mer…",
+    story: [
+      "Dans ce roman illustré, Joséphine a grandi. 11 ans, l’âge qui commence à bousculer les regards que l’on porte sur les adultes et sa vie d’enfant que l’on quitte doucement.",
+      "Cette année, son petit cousin Arthur l’accompagne pour des vacances en bord de mer chez son grand-père. Entre les plaisirs de l’été, les habitudes retrouvées et la joie d’être ensemble, les deux cousins savourent ces précieux moments auprès de leur grand-père.",
+      "Mais la mer n’a pas fini de leur réserver des surprises… Et voilà Joséphine et Arthur entraînés dans une aventure qu’ils ne sont pas près d’oublier !",
+      "Une histoire de complicité, qui invite les jeunes lecteurs à larguer les amarres, à se laisser porter par les aventures du grand large et par ce qu’elles enseignent !"
+    ],
+    birth: ["La suite du Jour du goéland : on y retrouve Joséphine, son grand-père et la mer."]
+  },
+  {
+    id: "bonjour-la-mer", type: "Album", title: "Bonjour, la mer !", img: "img/bonjour-la-mer.jpg",
+    publisher: "Éditions Marguerette", publisherUrl: "https://www.marguerette.com/", illus: "Jeanne Gauthier", date: "Avril 2026", age: "De 0 à 2 ans", color: "var(--sun)", isNew: true,
+    hook: "Des petits pas dans le sable… Une histoire comme un câlin pour les tout-petits.",
+    story: [
+      "Un album illustré pour les tout-petits de 0 à 2 ans.",
+      "Des petits pas dans le sable… Petit Antoine est sur la plage, de grandes mains veillent sur lui, tout en lui laissant la liberté d’explorer là où le mènent ses petites jambes potelées !",
+      "Une histoire comme un câlin pour mettre des mots sur les premières explorations des tout-petits, s’émerveiller avec eux de la beauté des bords de mer… et de la nature qui parfois nous joue des tours !"
+    ]
+  },
+  {
+    id: "iroquoises", type: "BD", title: "En terres iroquoises !", img: "img/iroquoises.jpg", extra: "img/iroquoises-2.jpg",
+    publisher: "Éditions Milan – collection Les Aventureurs", publisherUrl: "https://www.editionsmilan.com/", illus: "Maxime Belloche", illusLabel: "Dessin et couleurs", coauthor: "François Cossart", date: "Juin 2025", age: "Dès 7 ans · 56 pages", color: "var(--leaf)",
+    hook: "1635, port de Tadoussac : les premiers pas de Melchior et de son père dans le Nouveau Monde.",
+    story: [
+      "Suivez les premiers pas de Melchior et de son père Étienne dans le Nouveau Monde, et leur rencontre avec les Iroquois et les autres peuples natifs du Canada ! Une histoire sur les rives du Saint-Laurent.",
+      "En 1635, dans le port de Tadoussac au Canada, Melchior et son père Étienne débarquent du Renard Noir. Engagés dans une expédition aux côtés du cruel comte de Monségur, ils n’ont qu’une chose en tête : découvrir ce Nouveau Monde riche de promesses.",
+      "Mais alors qu’ils ont établi le campement, Melchior s’aventure seul, trop loin, et chute dans une cascade… Heureusement, le jeune Iroquois Wakiza, qui pêchait en contrebas, décide de le sauver. Étienne, fou d’inquiétude face à la disparition de son fils, se lance à sa poursuite contre l’avis du comte…"
+    ]
+  },
+  {
+    id: "abel-mandarine", type: "Album", title: "Abel et Mandarine", img: "img/abel-mandarine.jpg", extra: "img/abel-mandarine-2.jpg",
+    publisher: "Éditions Marguerette", publisherUrl: "https://www.marguerette.com/", illus: "Jeanne Gauthier", date: "Avril 2024", color: "var(--pink)",
+    hook: "Abel aime dessiner des fusées. Mandarine aime rêver en grand. Ensemble, ils foncent à vélo…",
+    story: [
+      "Abel aime les biscuits avec un goût de vanille, dessiner des fusées, la cabane du sentier côtier et tous les endroits où son vélo veut bien l’emmener !",
+      "Mandarine aime écrire dans ses carnets, rêver en grand, foncer à vélo et le vieux châtaignier !",
+      "Dans cet album, les deux enfants retrouvent avec joie leurs habitudes tout en se laissant guider et surprendre par la nature.",
+      "Abel et Mandarine, c’est aussi l’histoire d’une amitié, de celles qui enveloppent et construisent. Ce livre explore les joies de l’enfance libre dans une nature propice aux jeux, aux rêves et aux secrets."
+    ]
+  },
+  {
+    id: "ascension", type: "BD", title: "Une ascension explosive", img: "img/ascension.jpg", extra: "img/ascension-2.jpg",
+    publisher: "Éditions Milan – collection Les Aventureurs", publisherUrl: "https://www.editionsmilan.com/", illus: "Léa German", illusLabel: "Dessin", date: "Septembre 2023", age: "Dès 7 ans · 56 pages", color: "var(--coral)",
+    hook: "Mehdi et April grimpent l’Etna, puis partent seuls explorer le Stromboli de nuit…",
+    story: [
+      "En vacances en Italie avec leurs familles, les amis d’enfance Mehdi et April grimpent l’Etna avec un guide sicilien, Lino. Séduit par leur enthousiasme et surtout par la passion de Mehdi pour les volcans, Lino les invite ensuite sur l’île volcanique de Stromboli.",
+      "Alors que les adultes profitent du village, April et Mehdi partent seuls de nuit explorer le volcan et son dangereux tunnel de lave…"
+    ]
+  },
+  {
     id: "un-printemps", type: "Roman", title: "Un printemps", img: "img/un-printemps.png",
     publisher: "Éditions Milan", illus: null, date: "Mars 2023", color: "var(--sun)",
     hook: "« Je m’appelle Angèle. J’ai treize ans. Ma sœur est morte il y a quatre mois, et je ne crois pas que je puisse m’en remettre. Voilà. »",
@@ -10,6 +62,16 @@ const BOOKS = [
       "Au-delà de l’approche très sensible du deuil, il est fondamentalement question de quête de soi : qui est-on quand on perd ce par quoi l’on se définissait ?"
     ],
     storyLabel: "Le mot de l’éditeur"
+  },
+  {
+    id: "chachou", type: "Album", title: "Capitaine Chachou !", img: "img/chachou.jpg", extra: "img/chachou-2.jpg",
+    publisher: "Éditions Marguerette", publisherUrl: "https://www.marguerette.com/products/le-livre-capitaine-chachou", illus: "Jeanne Gauthier", date: "Mars 2023", age: "De 0 à 4 ans", color: "var(--sea)",
+    hook: "Chachou, un petit garçon amoureux de la mer et de son voilier, qu’il ne lâche jamais.",
+    story: [
+      "Chachou, c’est lui, un petit garçon amoureux de la mer et de son voilier, qu’il ne lâche jamais. Un voilier comme un doudou qu’il emporte partout…",
+      "Chachou, c’est aussi le pouvoir magique de l’imagination qui fait de chaque jour une aventure !",
+      "Avec ce livre, le tout-petit retrouve des images réconfortantes de ce qu’il connaît : la main de sa maman, le rituel de l’installation sur la plage… D’autres pages l’invitent à saisir la puissance de son imagination, celle qui l’emmène naviguer « pour de vrai » sur son voilier, qui fait de sa maman un phare et du goéland qui l’observe, un ami…"
+    ]
   },
   {
     id: "nils", type: "Roman", title: "Le secret de Nils", img: "img/nils.jpg",
@@ -102,13 +164,20 @@ const BOOKS = [
   }
 ];
 
+function credit(b) {
+  if (!b.illus) return b.publisher;
+  const lbl = b.illusLabel ? b.illusLabel.toLowerCase().replace("dessin et couleurs", "dessin") : "illustrations";
+  return `${lbl === "dessin" ? "Dessin" : "Illustrations"} : ${b.illus}`;
+}
+
 function bookCard(b) {
   return `<button class="book" data-id="${b.id}" data-type="${b.type}" style="--c:${b.color}">
-    <span class="book__img${b.wide ? " book__img--wide" : ""}"><img src="${b.img}" alt="Couverture de ${b.title}" loading="lazy"></span>
+    <span class="book__img${b.wide ? " book__img--wide" : ""}">${b.isNew ? '<span class="badge">Nouveauté</span>' : ""}<img src="${b.img}" alt="Couverture de ${b.title}" loading="lazy"></span>
     <span class="book__meta"><span class="tag">${b.type}</span><span class="year">${b.date.split(" ").pop()}</span></span>
     <span class="book__title">${b.title}</span>
+    <span class="book__credit">${credit(b)}</span>
     <span class="book__hook">${b.hook}</span>
-    <span class="book__more">Découvrir <span aria-hidden="true">→</span></span>
+    <span class="book__more">Découvrir le livre <span aria-hidden="true">→</span></span>
   </button>`;
 }
 
@@ -118,14 +187,16 @@ function openBook(id) {
   const dlg = document.getElementById("book-dialog");
   const pub = b.publisherUrl ? `<a href="${b.publisherUrl}" target="_blank" rel="noopener">${b.publisher}</a>` : b.publisher;
   dlg.querySelector(".dlg__body").innerHTML = `
-    <div class="dlg__cover" style="--c:${b.color}"><img src="${b.img}" alt="Couverture de ${b.title}"></div>
+    <div class="dlg__cover" style="--c:${b.color}"><img src="${b.img}" alt="Couverture de ${b.title}">${b.extra ? `<img src="${b.extra}" alt="">` : ""}</div>
     <div class="dlg__text">
-      <span class="tag">${b.type}</span>
+      <span class="tag" style="--c:${b.color}">${b.type}</span>
       <h2>${b.title}</h2>
       <dl class="facts">
+        <div><dt>Texte</dt><dd>Marie Le Cuziat${b.coauthor ? ` et ${b.coauthor}` : ""}</dd></div>
+        ${b.illus ? `<div><dt>${b.illusLabel || "Illustrations"}</dt><dd>${b.illus}</dd></div>` : ""}
         <div><dt>Éditeur</dt><dd>${pub}</dd></div>
-        ${b.illus ? `<div><dt>${b.illusLabel || "Illustratrice"}</dt><dd>${b.illus}</dd></div>` : ""}
         <div><dt>Parution</dt><dd>${b.date}</dd></div>
+        ${b.age ? `<div><dt>Pour qui ?</dt><dd>${b.age}</dd></div>` : ""}
       </dl>
       <h3>${b.storyLabel || "L’histoire"}</h3>
       ${b.story.map(p => `<p>${p}</p>`).join("")}
