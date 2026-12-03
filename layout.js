@@ -38,7 +38,7 @@ document.body.insertAdjacentHTML("beforeend", `
         <li><a href="${MARGUERETTE}" target="_blank" rel="noopener">Éditions Marguerette</a></li>
       </ul>
     </div>
-    <p class="copy">© Marie Le Cuziat ${new Date().getFullYear()} · Photos : <a href="https://www.instagram.com/byzoupice.visual/" target="_blank" rel="noopener">@byzoupice.visual</a> · Portrait dessiné : Helena Frank · Illustrations des livres : © leurs illustratrices et illustrateurs.</p>
+    <p class="copy">© Marie Le Cuziat ${new Date().getFullYear()} · Photos : <a href="https://www.instagram.com/byzoupice.visual/" target="_blank" rel="noopener">@byzoupice.visual</a> · Portrait dessiné : Helena Frank (<a href="https://www.instagram.com/helenafrankstudio/" target="_blank" rel="noopener">@helenafrankstudio</a>) · Illustrations des livres : © leurs illustratrices et illustrateurs.</p>
   </div>
 </footer>
 <dialog id="book-dialog" aria-label="Détail du livre">
