@@ -3,14 +3,13 @@ const BOOKS = [
   {
     id: "balise-rouge", type: "Roman", title: "La Balise rouge", img: "img/balise-rouge.jpg", extra: "img/balise-rouge-2.jpg",
     publisher: "Éditions Marguerette", publisherUrl: "https://www.marguerette.com/products/le-livre-la-balise-rouge", illus: "Jeanne Gauthier", date: "Décembre 2026", age: "Dès 7 ans · 104 pages", color: "var(--sea)", isNew: true,
-    hook: "Joséphine a grandi. Cette année, son petit cousin Arthur l’accompagne chez leur grand-père, au bord de la mer…",
+    hook: "Joséphine a grandi. Cette année, son petit cousin Arthur l’accompagne pour des vacances en bord de mer…",
     story: [
       "Dans ce roman illustré, Joséphine a grandi. 11 ans, l’âge qui commence à bousculer les regards que l’on porte sur les adultes et sa vie d’enfant que l’on quitte doucement.",
-      "Cette année, son petit cousin Arthur l’accompagne pour des vacances en bord de mer chez son grand-père. Entre les plaisirs de l’été, les habitudes retrouvées et la joie d’être ensemble, les deux cousins savourent ces précieux moments auprès de leur grand-père.",
+      "Cette année, son petit cousin Arthur l’accompagne pour des vacances en bord de mer. Entre les plaisirs de l’été, les habitudes retrouvées et la joie d’être ensemble, les deux cousins savourent ces précieux moments auprès de leur grand-père.",
       "Mais la mer n’a pas fini de leur réserver des surprises… Et voilà Joséphine et Arthur entraînés dans une aventure qu’ils ne sont pas près d’oublier !",
       "Une histoire de complicité, qui invite les jeunes lecteurs à larguer les amarres, à se laisser porter par les aventures du grand large et par ce qu’elles enseignent !"
-    ],
-    birth: ["La suite du Jour du goéland : on y retrouve Joséphine, son grand-père et la mer."]
+    ]
   },
   {
     id: "bonjour-la-mer", type: "Album", title: "Bonjour, la mer !", img: "img/bonjour-la-mer.jpg",
