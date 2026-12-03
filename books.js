@@ -144,7 +144,7 @@ const BOOKS = [
     publisher: "La Charte des auteurs et illustrateurs jeunesse", illus: null, date: "Octobre 2020", color: "var(--sun)",
     hook: "Ma nouvelle, L’annonce : maladie, guérison et espoir.",
     story: ["Dans ma nouvelle, intitulée L’annonce, il est question de maladie, de guérison, et d’espoir.", "Doc, le médecin qui suit Mathilde depuis des mois, lui annonce la bonne nouvelle : elle est guérie ! Alors qu’elle ne s’y attendait pas, la toute jeune fille est bouleversée. Tout se mélange dans sa tête, les mois parcourus à se battre et ceux à venir…"],
-    birth: ["Ce livre est un recueil de douze nouvelles, publié dans le cadre du concours Émergences, organisé par la Charte afin d’accompagner les autrices et auteurs de littérature jeunesse émergents sur la voie de la professionnalisation.", "Ma nouvelle L’annonce est à retrouver ici avec celles des onze autres lauréat·es : Émergences 2020, 12 auteur·rices pour la jeunesse."]
+    birth: ["Ce livre est un recueil de douze nouvelles, publié dans le cadre du concours Émergences, organisé par la Charte afin d’accompagner les autrices et auteurs de littérature jeunesse émergents sur la voie de la professionnalisation.", "Ma nouvelle L’annonce est à retrouver <a href=\"https://kdrive.infomaniak.com/app/share/118494/991ffb67-ab1b-49aa-8ede-a6dc390cadd7/preview/pdf/56122\" target=\"_blank\" rel=\"noopener\">ici</a> avec celles des onze autres lauréat·es : Émergences 2020, 12 auteur·rices pour la jeunesse."]
   },
   {
     id: "goutte", type: "Album", title: "Mais où vas-tu petite goutte ?", img: "img/dscf8744.jpg",
