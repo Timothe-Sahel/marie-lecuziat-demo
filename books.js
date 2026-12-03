@@ -56,6 +56,7 @@ const BOOKS = [
     publisher: "Éditions Milan", illus: null, date: "Mars 2023", color: "var(--sun)",
     hook: "« Je m’appelle Angèle. J’ai treize ans. Ma sœur est morte il y a quatre mois, et je ne crois pas que je puisse m’en remettre. Voilà. »",
     story: [
+      "« Je m’appelle Angèle. J’ai treize ans. Ma sœur est morte il y a quatre mois, et je ne crois pas que je puisse m’en remettre. Voilà. »",
       "Alors Angèle prend un agenda, et elle écrit. Un agenda, parce qu’il y a un prénom sur chaque page, une nouvelle personne à qui parler chaque jour. Et parce que le temps qui passe finit toujours par faire revenir le soleil.",
       "Un objet singulier pour un principe narratif original. Dans son agenda, la narratrice adresse chaque jour son « journal » au saint du jour, en le prenant parfois à partie, en réagissant à son nom, en créant une réelle interaction avec lui. C’est pourquoi le livre lui-même a la forme d’un agenda, et que le lecteur peut y suivre la narration au jour le jour, y compris les jours où Angèle… n’écrit pas.",
       "Au-delà de l’approche très sensible du deuil, il est fondamentalement question de quête de soi : qui est-on quand on perd ce par quoi l’on se définissait ?"
