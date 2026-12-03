@@ -53,7 +53,7 @@ const BOOKS = [
   },
   {
     id: "freres", type: "Album", title: "Frères", img: "img/freres.jpg", extra: "img/freres-2.jpg",
-    publisher: "L’Étagère du bas", illus: "Hua Ling Xu", date: "Juin 2023", age: "Dès 5 ans · 32 pages", color: "var(--sea)",
+    publisher: "L’Étagère du bas", illus: "Hualing Xu", date: "Juin 2023", age: "Dès 5 ans · 32 pages", color: "var(--sea)",
     hook: "Arùn est brun comme le café. Rey est blond comme les blés. Arùn et Rey sont frères.",
     story: [
       "Arùn est brun comme le café. Rey est blond comme les blés. L’un est grand, l’autre est petit. Ils ne sont pas amis, ni simples copains, ils ne sont pas voisins, ni même cousins. Arùn et Rey sont frères.",

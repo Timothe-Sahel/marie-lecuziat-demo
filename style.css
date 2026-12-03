@@ -166,8 +166,7 @@ dialog[open] { animation: pop .3s ease-out; }
 .drawing img { width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: top; border-radius: 6px; }
 .drawing figcaption { font: italic 500 1rem/1.2 var(--f-display); text-align: center; padding-top: 6px; color: var(--muted); }
 .drawing { position: relative; }
-.asterisk { position: absolute; right: 8px; bottom: 4px; font: italic 500 1rem/1 var(--f-display); color: var(--muted); }
-.footnote { font: italic 400 .8rem/1.5 var(--f-body); color: var(--muted); margin: 28px 0 0; }
+.footnote { font: italic 400 .68rem/1.5 var(--f-body); color: var(--muted); margin: 28px 0 0; }
 .footnote a { color: inherit; }
 .signature { font: italic 500 2rem/1 var(--f-display); color: var(--sage-dark); margin: .6em 0 0; }
 @media (max-width: 520px) { .bio__child { grid-template-columns: 110px 1fr; gap: 16px; } }
