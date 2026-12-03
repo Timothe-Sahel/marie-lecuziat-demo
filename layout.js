@@ -36,12 +36,9 @@ document.body.insertAdjacentHTML("beforeend", `
       <ul>
         <li><a href="${INSTA}" target="_blank" rel="noopener">Instagram @marielecuziat</a></li>
         <li><a href="${MARGUERETTE}" target="_blank" rel="noopener">Éditions Marguerette</a></li>
-        <li><a href="https://www.editionsmilan.com/" target="_blank" rel="noopener">Éditions Milan</a></li>
-        <li><a href="https://www.editionscepages.fr/" target="_blank" rel="noopener">Éditions Cépages</a></li>
-        <li><a href="https://www.editions400coups.com/" target="_blank" rel="noopener">Éditions Les 400 coups</a></li>
       </ul>
     </div>
-    <p class="copy">© Marie Le Cuziat ${new Date().getFullYear()} · Photos : Joackim · Portraits dessinés : Helena Frank · Illustrations des livres : © leurs illustratrices et illustrateurs.</p>
+    <p class="copy">© Marie Le Cuziat ${new Date().getFullYear()} · Photos : Joackim · Portrait dessiné : Helena Frank · Illustrations des livres : © leurs illustratrices et illustrateurs.</p>
   </div>
 </footer>
 <dialog id="book-dialog" aria-label="Détail du livre">

@@ -20,15 +20,18 @@
     <div class="bio__text reveal">
       <span class="eyebrow">Qui suis-je ?</span>
       <h1 style="font-size:clamp(2.6rem,6vw,4.4rem)">Marie Le Cuziat</h1>
-      <p class="lead">J’aime raconter les moments de vie et mettre en mots les souvenirs précieux de l’enfance. J’écris pour les petits et les plus grands, des albums et des romans.</p>
-      <p>À six ans, j’habite à côté de la NASA. J’aime les ribs à la sauce barbecue, les rodéos, les paillettes et marcher pieds nus sur la moquette. À cette époque, dans ma tête, il y a des rêves fous, des voyages extraordinaires et des milliards de possibilités. Mon activité préférée est de me raconter des histoires, plein d’histoires…</p>
-      <p>Depuis, j’ai un peu grandi, un peu déménagé, réalisé quelques rêves et fait des voyages extraordinaires. J’ai posé mes valises en Bretagne et je me raconte toujours des histoires. J’ai compris quelque chose d’important : <strong>c’est encore mieux de les partager !</strong></p>
-      <p>Je suis aussi cofondatrice des <a href="https://www.marguerette.com/" target="_blank" rel="noopener">éditions Marguerette</a>, et je vais à la rencontre des lectrices et lecteurs dans les écoles et les médiathèques.</p>
-      <div class="drawings">
-        <figure><img src="img/portrait-enfant.jpg" alt="Marie enfant, dessinée par Helena Frank"><figcaption>à six ans</figcaption></figure>
-        <figure><img src="img/portrait-adulte.jpg" alt="Marie aujourd’hui, dessinée par Helena Frank"><figcaption>aujourd’hui</figcaption></figure>
+      <p class="lead">Autrice pour la jeunesse, j’aime raconter les moments de vie et mettre en mots les souvenirs précieux de l’enfance. J’écris pour les petits et les plus grands, des albums et des romans.</p>
+      <div class="bio__child">
+        <figure class="drawing"><img src="img/portrait-enfant.jpg" alt="Marie enfant, dessinée par Helena Frank"><figcaption>à six ans</figcaption></figure>
+        <p>À six ans, j’habitais à côté de la NASA. J’aimais les ribs à la sauce barbecue, les rodéos, les paillettes et marcher pieds nus sur la moquette. À cette époque, dans ma tête, il y avait des rêves fous, des voyages extraordinaires et des milliards de possibilités. Mon activité préférée est de me raconter des histoires, plein d’histoires…</p>
       </div>
-      <p class="photo-credit" style="margin-top:10px">Portraits dessinés par Helena Frank</p>
+      <p>Depuis, j’ai un peu grandi, un peu déménagé, réalisé quelques rêves et fait des voyages extraordinaires. J’ai posé mes valises en Bretagne, région dont je suis originaire et qui m’inspire tant.</p>
+      <p>Évidemment, j’ai continué de me raconter des histoires. Avec une envie nouvelle : <strong>les partager avec vous !</strong></p>
+      <p class="lead" style="margin:1.2em 0">Bienvenue dans mon univers !</p>
+      <p>Je suis également l’heureuse cofondatrice de la maison d’édition <a href="https://www.marguerette.com/" target="_blank" rel="noopener">Marguerette</a>, créée fin 2020 en binôme avec l’illustratrice Jeanne Gauthier. Notre envie commune : célébrer l’enfance, les liens qui nous unissent et la nature, tout particulièrement celle des bords de mer.</p>
+      <p>À bientôt, à l’occasion d’un salon, d’une rencontre en classe ou ailleurs !</p>
+      <p class="signature">Marie</p>
+      <p class="photo-credit" style="margin-top:6px">Portrait dessiné par Helena Frank</p>
     </div>
   </div>
 </section>
@@ -36,10 +39,14 @@
 <section class="section" id="contact" style="background:var(--cream-2)">
   <div class="wrap">
     <div class="section-head reveal">
-      <div><span class="eyebrow">Une rencontre, une classe, un salon ?</span><h2>Écrivez-moi</h2></div>
+      <div><span class="eyebrow">Une rencontre, un salon, un projet ?</span><h2>Écrivez-moi</h2></div>
     </div>
     <div class="contact">
-      <form class="card form reveal" id="form">
+      <form class="card form reveal" id="form" action="https://formsubmit.co/lecuziatmarie@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Nouveau message depuis le site marie-lecuziat">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://timothe-sahel.github.io/marie-lecuziat-demo/contact.html?envoye=1#contact">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
         <div class="row">
           <label>Nom<input name="nom" required autocomplete="name"></label>
           <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
@@ -51,7 +58,7 @@
         </label>
         <label>Message<textarea name="message" required placeholder="Bonjour Marie…"></textarea></label>
         <div><button class="btn" type="submit">Envoyer le message</button></div>
-        <p class="ok">Merci ! Votre message est bien parti (démo : rien n’est encore envoyé).</p>
+        <p class="ok">Merci ! Votre message est bien parti, je vous réponds très vite.</p>
       </form>
       <div class="links tiles reveal" style="margin-top:0">
         <a class="tile" href="https://www.instagram.com/marielecuziat/" target="_blank" rel="noopener"><span><b>Instagram</b><small>@marielecuziat</small></span><span class="arr">↗</span></a>
@@ -66,7 +73,7 @@
 <script src="books.js"></script>
 <script src="layout.js"></script>
 <script>
-  document.getElementById("form").addEventListener("submit", e => { e.preventDefault(); e.target.classList.add("sent"); e.target.reset(); });
+  if (new URLSearchParams(location.search).has("envoye")) document.getElementById("form").classList.add("sent");
 </script>
 </body>
 </html>
