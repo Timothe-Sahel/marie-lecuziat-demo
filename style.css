@@ -217,3 +217,8 @@ dialog[open] { animation: pop .3s ease-out; }
 /* ---------- Texte justifié (bords droits à gauche et à droite) ---------- */
 .bio__text p, .dlg__text p, .section-head p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 .signature, .bio__text .lead, .footnote { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
+
+/* Accueil : le texte d'intro prend exactement la largeur du nom */
+.hero .wrap > div:first-child { width: fit-content; max-width: 100%; }
+.hero h1 { width: fit-content; }
+.hero .lead { max-width: none; width: 0; min-width: 100%; }
