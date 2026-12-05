@@ -222,8 +222,3 @@ dialog[open] { animation: pop .3s ease-out; }
 .hero .wrap > div:first-child { width: fit-content; max-width: 100%; }
 .hero h1 { width: fit-content; }
 .hero .lead { max-width: none; width: 0; min-width: 100%; }
-/* Qui suis-je : le texte en italique prend la largeur du nom (sur ordinateur) */
-@media (min-width: 861px) {
-  .name-block { width: fit-content; max-width: 100%; }
-  .name-block .lead { width: 0; min-width: 100%; }
-}
